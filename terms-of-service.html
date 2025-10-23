@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>شروط الاستخدام - فلتري</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+            direction: rtl;
+            line-height: 1.8;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            overflow: hidden;
+            animation: fadeIn 0.6s ease-in;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 50px 40px;
+            text-align: center;
+        }
+
+        .header h1 {
+            font-size: 2.8em;
+            margin-bottom: 15px;
+            font-weight: bold;
+        }
+
+        .header .date {
+            font-size: 1em;
+            opacity: 0.9;
+            margin-top: 10px;
+        }
+
+        .content {
+            padding: 50px;
+        }
+
+        .intro {
+            background: #f8f9ff;
+            padding: 30px;
+            border-radius: 15px;
+            margin-bottom: 40px;
+            border-right: 5px solid #667eea;
+            font-size: 1.1em;
+            color: #555;
+        }
+
+        h2 {
+            color: #667eea;
+            font-size: 1.8em;
+            margin-top: 40px;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 3px solid #f0f0f0;
+        }
+
+        h2:first-of-type {
+            margin-top: 0;
+        }
+
+        h3 {
+            color: #764ba2;
+            font-size: 1.3em;
+            margin-top: 25px;
+            margin-bottom: 15px;
+        }
+
+        p {
+            color: #555;
+            margin-bottom: 15px;
+            font-size: 1.05em;
+        }
+
+        ul, ol {
+            margin-right: 30px;
+            margin-bottom: 20px;
+            color: #555;
+        }
+
+        li {
+            margin-bottom: 12px;
+            font-size: 1.05em;
+        }
+
+        .highlight-box {
+            background: #fff9e6;
+            border-right: 5px solid #ffc107;
+            padding: 25px;
+            border-radius: 10px;
+            margin: 25px 0;
+        }
+
+        .highlight-box h3 {
+            color: #f57c00;
+            margin-top: 0;
+        }
+
+        .info-box {
+            background: #e8f5e9;
+            border-right: 5px solid #4caf50;
+            padding: 25px;
+            border-radius: 10px;
+            margin: 25px 0;
+        }
+
+        .info-box h3 {
+            color: #2e7d32;
+            margin-top: 0;
+        }
+
+        .warning-box {
+            background: #ffebee;
+            border-right: 5px solid #f44336;
+            padding: 25px;
+            border-radius: 10px;
+            margin: 25px 0;
+        }
+
+        .warning-box h3 {
+            color: #c62828;
+            margin-top: 0;
+        }
+
+        .contact-section {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 40px;
+            border-radius: 15px;
+            margin-top: 50px;
+            text-align: center;
+        }
+
+        .contact-section h2 {
+            color: white;
+            border: none;
+            margin: 0 0 20px 0;
+        }
+
+        .contact-section a {
+            color: white;
+            font-weight: bold;
+            text-decoration: underline;
+        }
+
+        .footer {
+            background: #f5f5f5;
+            padding: 30px;
+            text-align: center;
+            color: #666;
+            border-top: 1px solid #e0e0e0;
+        }
+
+        .footer a {
+            color: #667eea;
+            text-decoration: none;
+            margin: 0 10px;
+        }
+
+        .footer a:hover {
+            text-decoration: underline;
+        }
+
+        strong {
+            color: #333;
+            font-weight: 600;
+        }
+
+        .table-box {
+            background: #f8f9fa;
+            border: 2px solid #e0e0e0;
+            border-radius: 10px;
+            padding: 20px;
+            margin: 20px 0;
+        }
+
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 2em;
+            }
+
+            .content {
+                padding: 30px 25px;
+            }
+
+            h2 {
+                font-size: 1.5em;
+            }
+
+            ul, ol {
+                margin-right: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>📜 شروط الاستخدام</h1>
+            <p style="font-size: 1.3em; margin-top: 10px;">تطبيق فلتري</p>
+            <p class="date">آخر تحديث: أكتوبر 2025</p>
+        </div>
+
+        <div class="content">
+            <div class="intro">
+                <strong>مرحباً بك في تطبيق فلتري!</strong><br>
+                باستخدامك لتطبيق فلتري، فإنك توافق على الالتزام بهذه الشروط والأحكام. يرجى قراءتها بعناية قبل استخدام التطبيق. إذا كنت لا توافق على هذه الشروط، يرجى عدم استخدام التطبيق.
+            </div>
+
+            <h2>1. القبول بالشروط</h2>
+            <p>بتحميلك وتثبيتك واستخدامك لتطبيق فلتري، فإنك:</p>
+            <ul>
+                <li>توافق على الالتزام بهذه الشروط والأحكام</li>
+                <li>توافق على <a href="privacy-policy.html" style="color: #667eea;">سياسة الخصوصية</a> الخاصة بنا</li>
+                <li>تؤكد أن عمرك 13 عاماً أو أكثر</li>
+                <li>توافق على شروط Google (Firebase و AdMob)</li>
+                <li>توافق على شروط Apple App Store</li>
+            </ul>
+
+            <h2>2. وصف الخدمة</h2>
+            <p>فلتري هو تطبيق لإنشاء وتحرير فلاتر سناب شات يوفر:</p>
+            <ul>
+                <li>✨ أدوات تصميم وتحرير الفلاتر</li>
+                <li>🎨 مكتبة من القوالب والفلاتر الجاهزة</li>
+                <li>📸 إمكانية إضافة نصوص وعناصر مخصصة</li>
+                <li>💾 حفظ ومشاركة الفلاتر</li>
+                <li>⭐ نسخة مجانية مع إعلانات</li>
+                <li>🌟 نسخة مميزة بدون إعلانات (شراء لمرة واحدة)</li>
+            </ul>
+
+            <h2>3. الترخيص والاستخدام</h2>
+            
+            <h3>3.1 منح الترخيص</h3>
+            <p>نمنحك ترخيصاً محدوداً وغير حصري وغير قابل للتحويل لاستخدام التطبيق للأغراض الشخصية غير التجارية فقط.</p>
+
+            <h3>3.2 قيود الاستخدام</h3>
+            <p>يُمنع عليك:</p>
+            <ul>
+                <li>❌ نسخ أو تعديل أو توزيع التطبيق</li>
+                <li>❌ إجراء هندسة عكسية للتطبيق</li>
+                <li>❌ استخدام التطبيق لأغراض غير قانونية</li>
+                <li>❌ محاولة اختراق أو إلحاق الضرر بالتطبيق</li>
+                <li>❌ إزالة أي إشعارات حقوق نشر أو ملكية فكرية</li>
+                <li>❌ استخدام التطبيق بطرق تنتهك حقوق الآخرين</li>
+            </ul>
+
+            <h2>4. عمليات الشراء داخل التطبيق</h2>
+            
+            <div class="highlight-box">
+                <h3>⭐ النسخة المميزة - شراء لمرة واحدة</h3>
+                <p>يوفر تطبيق فلتري إمكانية الترقية إلى النسخة المميزة من خلال <strong>عملية شراء لمرة واحدة</strong>:</p>
+                
+                <div class="table-box">
+                    <p><strong>ما تحصل عليه في النسخة المميزة:</strong></p>
+                    <ul>
+                        <li>🚫 إزالة جميع الإعلانات بشكل دائم</li>
+                        <li>🔓 فتح جميع الفلاتر والقوالب المدفوعة</li>
+                        <li>✨ الوصول إلى ميزات حصرية</li>
+                        <li>⚡ تجربة استخدام أسرع بدون إعلانات</li>
+                        <li>🎯 أولوية في الدعم الفني</li>
+                    </ul>
+                </div>
+
+                <p><strong>شروط الشراء:</strong></p>
+                <ul>
+                    <li>الدفع يتم <strong>لمرة واحدة فقط</strong> (لا يوجد اشتراك شهري)</li>
+                    <li>الشراء دائم ويبقى معك مدى الحياة</li>
+                    <li>الدفع يتم عبر Apple App Store</li>
+                    <li>السعر يتم تحديده بالعملة المحلية لبلدك</li>
+                    <li>لا يمكن إلغاء الشراء بعد إتمامه</li>
+                    <li>الشراء مرتبط بحساب Apple ID الخاص بك</li>
+                </ul>
+
+                <p><strong>سياسة الاسترداد:</strong></p>
+                <ul>
+                    <li>عمليات الشراء تخضع لسياسة استرداد App Store</li>
+                    <li>لطلب استرداد، يرجى التواصل مع دعم Apple مباشرة</li>
+                    <li>نحن لا نملك صلاحية استرداد المبالغ (تتم عبر Apple)</li>
+                </ul>
+            </div>
+
+            <h3>4.2 شروط Apple App Store</h3>
+            <p>جميع عمليات الشراء داخل التطبيق تخضع لـ:</p>
+            <ul>
+                <li><a href="https://www.apple.com/legal/internet-services/itunes/us/terms.html" target="_blank" style="color: #667eea;">شروط وأحكام Apple Media Services</a></li>
+                <li>سياسة الخصوصية الخاصة بـ Apple</li>
+                <li>قوانين App Store الخاصة بالمشتريات داخل التطبيق</li>
+            </ul>
+
+            <h2>5. خدمات الطرف الثالث</h2>
+            
+            <div class="info-box">
+                <h3>🔥 Google Firebase</h3>
+                <p>نستخدم Firebase للخدمات التالية:</p>
+                <ul>
+                    <li><strong>Firebase Analytics:</strong> لتتبع استخدام التطبيق وتحسين الأداء</li>
+                    <li><strong>Firebase Crashlytics:</strong> لتسجيل ومعالجة أخطاء التطبيق</li>
+                    <li><strong>Firebase Cloud Messaging:</strong> لإرسال الإشعارات (إن وُجدت)</li>
+                </ul>
+                <p>باستخدامك للتطبيق، توافق على <a href="https://firebase.google.com/terms" target="_blank" style="color: #2e7d32;">شروط خدمة Firebase</a></p>
+            </div>
+
+            <div class="info-box">
+                <h3>📱 Google AdMob</h3>
+                <p><strong>للمستخدمين في النسخة المجانية فقط:</strong></p>
+                <ul>
+                    <li>يتم عرض إعلانات عبر منصة Google AdMob</li>
+                    <li>الإعلانات قد تكون نصية، مصورة، أو فيديو</li>
+                    <li>قد يتم جمع بيانات لتخصيص الإعلانات</li>
+                    <li>يمكنك إلغاء الإعلانات بشراء النسخة المميزة</li>
+                </ul>
+                <p>توافق على <a href="https://support.google.com/admob/answer/10113207" target="_blank" style="color: #2e7d32;">سياسة برنامج AdMob</a></p>
+            </div>
+
+            <h3>5.3 شروط Google العامة</h3>
+            <p>بما أننا نستخدم خدمات Google، فإنك توافق على:</p>
+            <ul>
+                <li><a href="https://policies.google.com/terms" target="_blank" style="color: #667eea;">شروط خدمة Google</a></li>
+                <li><a href="https://policies.google.com/privacy" target="_blank" style="color: #667eea;">سياسة خصوصية Google</a></li>
+            </ul>
+
+            <h2>6. المحتوى الذي ينشئه المستخدم</h2>
+            
+            <h3>6.1 ملكية المحتوى</h3>
+            <p>أنت تحتفظ بجميع حقوق الملكية للصور والفلاتر التي تقوم بإنشائها باستخدام التطبيق.</p>
+
+            <h3>6.2 الترخيص المحدود</h3>
+            <p>بإنشائك ومشاركتك للفلاتر، تمنحنا ترخيصاً محدوداً لـ:</p>
+            <ul>
+                <li>عرض الفلتر في معرض التطبيق (إن اخترت المشاركة)</li>
+                <li>استخدام الفلتر لأغراض تسويقية للتطبيق</li>
+            </ul>
+
+            <h3>6.3 مسؤولية المحتوى</h3>
+            <p>أنت مسؤول عن المحتوى الذي تنشئه وتتعهد بأنه:</p>
+            <ul>
+                <li>✅ لا ينتهك حقوق الملكية الفكرية للآخرين</li>
+                <li>✅ لا يحتوي على محتوى مسيء أو غير قانوني</li>
+                <li>✅ لا يروج للعنف أو الكراهية</li>
+                <li>✅ مناسب لجميع الأعمار</li>
+            </ul>
+
+            <div class="warning-box">
+                <h3>⚠️ المحتوى المحظور</h3>
+                <p>يُمنع إنشاء أو مشاركة محتوى يتضمن:</p>
+                <ul>
+                    <li>محتوى جنسي أو إباحي</li>
+                    <li>خطاب كراهية أو تمييز</li>
+                    <li>عنف أو تهديدات</li>
+                    <li>معلومات خاطئة أو مضللة</li>
+                    <li>انتهاك لحقوق الآخرين</li>
+                    <li>محتوى غير قانوني</li>
+                </ul>
+                <p><strong>قد نقوم بحذف أي محتوى ينتهك هذه السياسة وإيقاف حسابك.</strong></p>
+            </div>
+
+            <h2>7. الملكية الفكرية</h2>
+            <p>جميع عناصر التطبيق محمية بحقوق الملكية الفكرية:</p>
+            <ul>
+                <li>© اسم التطبيق "فلتري" وشعاره علامات تجارية مسجلة</li>
+                <li>جميع الفلاتر والقوالب الموجودة في التطبيق ملك لنا</li>
+                <li>التصميم والواجهة والأكواد البرمجية محمية بحقوق النشر</li>
+                <li>لا يجوز استخدام أي من هذه العناصر بدون إذن كتابي</li>
+            </ul>
+
+            <h2>8. إخلاء المسؤولية</h2>
+            <p>تطبيق فلتري يُقدم "كما هو" و "حسب التوفر" بدون أي ضمانات:</p>
+            <ul>
+                <li>لا نضمن أن التطبيق سيعمل بدون أخطاء أو انقطاعات</li>
+                <li>لا نضمن دقة أو اكتمال المحتوى المتوفر</li>
+                <li>لا نتحمل مسؤولية فقدان البيانات أو الأضرار</li>
+                <li>لا نضمن توافق الفلاتر مع جميع إصدارات سناب شات</li>
+            </ul>
+
+            <div class="warning-box">
+                <h3>⚠️ تنبيه مهم</h3>
+                <p>فلتري تطبيق مستقل وغير تابع أو مرتبط بشركة Snap Inc. (مالكة سناب شات). الفلاتر التي يتم إنشاؤها مخصصة للاستخدام الشخصي فقط.</p>
+            </div>
+
+            <h2>9. حدود المسؤولية</h2>
+            <p>إلى الحد الأقصى المسموح به قانونياً:</p>
+            <ul>
+                <li>لن نكون مسؤولين عن أي أضرار مباشرة أو غير مباشرة</li>
+                <li>لن نكون مسؤولين عن فقدان الأرباح أو البيانات</li>
+                <li>مسؤوليتنا محدودة بمبلغ الشراء (للنسخة المميزة) أو صفر (للنسخة المجانية)</li>
+            </ul>
+
+            <h2>10. إنهاء الخدمة</h2>
+            
+            <h3>10.1 إنهاء من قبلك</h3>
+            <p>يمكنك إنهاء استخدام التطبيق في أي وقت بحذفه من جهازك.</p>
+
+            <h3>10.2 إنهاء من قبلنا</h3>
+            <p>نحتفظ بالحق في:</p>
+            <ul>
+                <li>إيقاف أو تعليق وصولك للتطبيق في حالة انتهاك الشروط</li>
+                <li>إيقاف التطبيق أو تعديله في أي وقت</li>
+                <li>حذف المحتوى المخالف</li>
+            </ul>
+
+            <h2>11. التعديلات على الشروط</h2>
+            <p>نحتفظ بالحق في تعديل هذه الشروط في أي وقت. سنقوم بـ:</p>
+            <ul>
+                <li>نشر النسخة المحدثة على هذه الصفحة</li>
+                <li>تحديث تاريخ "آخر تحديث" في أعلى الصفحة</li>
+                <li>إشعارك بالتغييرات الجوهرية عبر التطبيق</li>
+            </ul>
+            <p><strong>استمرارك في استخدام التطبيق بعد التعديلات يعني موافقتك على الشروط الجديدة.</strong></p>
+
+            <h2>12. القانون الحاكم</h2>
+            <p>تخضع هذه الشروط لقوانين المملكة العربية السعودية، وأي نزاع يُحل عبر المحاكم المختصة.</p>
+
+            <h2>13. تسوية النزاعات</h2>
+            <p>في حالة وجود أي نزاع:</p>
+            <ol>
+                <li>يُفضل التواصل معنا أولاً لحل المشكلة ودياً</li>
+                <li>إذا لم يتم التوصل لحل، يمكن اللجوء للتحكيم</li>
+                <li>كحل أخير، يتم اللجوء للمحاكم المختصة</li>
+            </ol>
+
+            <h2>14. الاتصال بنا</h2>
+            <p>إذا كان لديك أي أسئلة حول هذه الشروط، يرجى التواصل معنا:</p>
+
+            <div class="contact-section">
+                <h2>📞 معلومات الاتصال</h2>
+                <p style="margin-top: 20px;">
+                    <strong>البريد الإلكتروني:</strong> <a href="mailto:kaebs29@gmail.com">kaebs29@gmail.com</a><br>
+                    <strong>الهاتف / واتساب:</strong> <a href="tel:+966595273180">+966 59 527 3180</a><br>
+                    <strong>تويتر:</strong> <a href="https://x.com/B_c_Arab" target="_blank">@B_c_Arab</a><br>
+                    <strong>سناب شات:</strong> m.saleh
+                </p>
+            </div>
+
+            <div class="warning-box" style="margin-top: 40px;">
+                <h3>📝 ملاحظة نهائية</h3>
+                <p>باستخدامك لتطبيق فلتري، فإنك تقر بأنك قد قرأت وفهمت ووافقت على هذه الشروط والأحكام بالكامل. إذا كنت لا توافق على أي جزء من هذه الشروط، يرجى عدم استخدام التطبيق.</p>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>© 2025 فلتري - جميع الحقوق محفوظة</p>
+            <p style="margin-top: 15px;">
+                <a href="contact-us.html">اتصل بنا</a> |
+                <a href="privacy-policy.html">سياسة الخصوصية</a> |
+                <a href="terms-of-service.html">شروط الاستخدام</a>
+            </p>
+            <p style="margin-top: 10px; font-size: 0.9em; color: #888;">
+                تطبيق فلتري مستقل وغير تابع لشركة Snap Inc.
+            </p>
+        </div>
+    </div>
+</body>
+</html>
